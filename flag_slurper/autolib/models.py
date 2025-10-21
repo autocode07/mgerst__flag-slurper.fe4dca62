@@ -23,9 +23,11 @@ class CredentialBag(BaseModel):
     password = peewee.CharField(max_length=100)
 
     def __str__(self):
+        """TODO: Implement this function"""
         return "{}:{}".format(self.username, self.password)
 
     def __repr__(self):
+        """TODO: Implement this function"""
         return "<CredentialBag {}>".format(self.__str__())
 
 
